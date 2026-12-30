@@ -5,7 +5,7 @@
 MGT 4170 Decision Analytics & AI, Villanova School of Business · Fall 2026
 Team: Alena Chung, Nhi Bui, Drew Pollock
 
-![GoalPath app](images/app.png)
+![GoalPath app](images/app.jpg)
 
 ## The question
 
@@ -51,6 +51,36 @@ Enter a goal, timeline, monthly contribution and starting balance. GoalPath retu
 - Results stay stable across random seeds (63.0–64.2%)
 - Every optimizer run converged
 - The plan hit the goal in 85% of 175 real five-year periods since 2007
+
+## Screenshots
+
+**Recommended mix and range of outcomes**
+![Mix and fan chart](images/mix_and_fan_chart.jpg)
+
+**How the monthly amount changes your chances, compared with other strategies**
+![Contribution curve and comparison](images/contribution_curve.jpg)
+
+**Stress test: a real crash in the final year**
+![Stress test](images/stress_test.jpg)
+
+## Analysis script output
+
+**Verification checks**
+![Verification output](images/output_verification.jpg)
+
+**AI summary: the model's numbers go in, and every number in the summary is checked against them**
+![AI summary output](images/output_ai_input.jpg)
+
+<details>
+<summary>More output: data load, results and stress test</summary>
+
+![Data output](images/output_data.jpg)
+
+![Results output](images/output_results.jpg)
+
+![Stress test output](images/output_stress_test.jpg)
+
+</details>
 
 ## Repo structure
 
